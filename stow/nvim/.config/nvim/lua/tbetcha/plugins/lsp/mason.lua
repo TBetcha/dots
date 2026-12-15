@@ -48,6 +48,7 @@ return {
         "eslint_d",
         "fantomas",
         "csharpier",
+        "spring-javaformat",
       },
     })
   end,

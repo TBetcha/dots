@@ -30,7 +30,7 @@ alias vimdiff 'nvim -d'
 alias tx "tmux"
 alias txl "tmux ls"
 alias txkS "tmux kill-server"
-alias txks "tmux kill-session -t"
+alias txk "tmux kill-session -t"
 alias txa "tmux attach-session -t"
 alias txd "tmux detach -s"
 alias txn "tmux new -s"
@@ -48,7 +48,7 @@ abbr kill-spaces "rm ~/Library/Preferences/com.apple.spaces.plist"
 abbr y "yazi"
 alias python "python3"
 alias pip "pip3"
-thefuck --alias fck | source 
+thefuck --alias wtf | source 
 
 
 # ls aliases

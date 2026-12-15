@@ -154,6 +154,13 @@ require("lazy").setup({
   "kamykn/spelunker.vim",
   "kevinhwang91/nvim-bqf",
   -- "hiphish/rainbow-delimiters",
+  {
+    "nvim-java/nvim-java",
+    config = function()
+      require("java").setup()
+      vim.lsp.enable("jdtls")
+    end,
+  },
   change_detection = {
     notify = false,
   },
